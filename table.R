@@ -152,9 +152,27 @@ clean_standings |>
     column_labels.border.bottom.color = "#E10600",
     column_labels.border.bottom.width = px(2),
     table.font.size = px(12),
-    data_row.padding = px(8)
+    table.font.names = c(
+      "Titillium Web",
+      "Inter",
+      "Roboto",
+      "Helvetica Neue",
+      "Arial",
+      "sans-serif"
+    ),
+    data_row.padding = px(10)
+  ) |>
+  opt_css(
+    css = "@import url('https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap');"
   ) |>
   cols_align(
     align = "center",
-    columns = c(country, position, permanent_number, wins, constructors_name)
+    columns = c(
+      country,
+      position,
+      permanent_number,
+      wins,
+      constructors_name,
+      points
+    )
   )
